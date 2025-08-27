@@ -1,6 +1,5 @@
 ##Avaliação de Qualidade de Leituras: FastQC e MultiQC
 
-
 **Objetivo**
 
 Avaliar a qualidade das leituras de sequenciamento utilizando FastQC, consolidar os resultados com MultiQC e documentar como acessar tanto os relatórios em formato interativo (HTML) quanto os arquivos tabulares (multiqc_data/) que podem ser usados em análises estatísticas posteriores.
@@ -16,6 +15,7 @@ conda activate qc_reads
 ```
 
 **2. Execução do FastQC**
+---
 *2.1 Arquivo único*
 
 ```bash
@@ -68,7 +68,7 @@ execute:
 ```bash
 multiqc fastqc_results/ -o multiqc_report/
 ```
-
+---
 Isso produzirá:
 
 ## Arquivos gerados pelo MultiQC
@@ -82,7 +82,7 @@ Isso produzirá:
 | `multiqc_data/multiqc.log`                   | Registro da execução do MultiQC.                                         | Auditoria e rastreabilidade das análises.                                     |
 ```
 
-
+---
 *5. Interpretação dos resultados*
 
 ```bash
@@ -94,9 +94,10 @@ multiqc_general_stats.txt → visão comparativa resumida entre amostras.
 multiqc_fastqc.txt → resultados completos, organizados para integração em análises downstream (estatísticas, gráficos personalizados, etc.).
 
 ```
+---
 
-Podem usar o multiqc_fastqc.txt traduzi-lo e adiciona-lo no documentos em uma tabela bem organizada.
-
+#Podem usar o multiqc_fastqc.txt traduzi-lo e adiciona-lo no documentos em uma tabela bem organizada.
+---
 
 Autor: [Tiago Belintani 2025](https://tiagobelintani.github.io/)
 *BravetheSun*
